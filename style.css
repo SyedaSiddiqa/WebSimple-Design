@@ -1,0 +1,693 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* box-sizing: border-box; */
+}
+body{
+    font-family: 'Poppins', sans-serif;
+     margin-right: 5%;
+     margin-left: 5%;
+     background:linear-gradient(90deg, #d5e1fb 20%, #f0f4ff 90%);
+
+
+   
+}
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 100px;
+    background-color: white;
+    border-radius: 40px;
+    margin-top: 30px;
+    height: 58px;
+    margin-left: 70px;
+    margin-right: 70px;
+}
+.navbar{
+    display: flex;
+    gap: 40px;
+   
+}
+.navbar a{
+    color:#adadad;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+    padding-top: 10px;
+}
+
+.header span{
+    color:blue;
+}
+.loginbtn {
+  color: #3b6fd1;
+  width: 90px;
+  height: 38px;
+  border: 2px solid #3b6fd1;   /* full border define karo */
+  border-radius: 40px;
+  background-color: white;
+  outline: none;               /* extra outline remove */
+}
+.loginbtn:hover{
+    background-color: #3b6fd1;
+    color: white;
+     box-shadow: 0 8px 20px rgba(59, 111, 209, 0.4);
+        transform: translateY(-2px);
+}
+.bookcallbtn {
+  color: white;
+  width: 120px;
+  height: 40px;
+  border: 2px solid #3b6fd1;   /* full border define karo */
+  border-radius: 40px;
+  background-color:#1e6cff;
+  outline: none;   
+  font-weight: bolder;            /* extra outline remove */
+}
+.bookcallbtn:hover{
+    background-color: #1551c0;
+     box-shadow: 0 8px 20px rgba(88, 140, 237, 0.4);
+    transform: translateY(-2px);
+}
+.dropdown {
+  position: relative;
+  margin-top: 10px;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  list-style: none;
+  min-width: 180px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown-menu li a {
+  display: block;
+  padding: 10px;
+  text-decoration: none;
+  color: black;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+.ranked{
+    background-color: white;
+    border: 20px solid white;
+   margin-top: 60px;
+    margin-left: 35%;
+    margin-right: 50px;
+    border-radius: 30px;
+    color: #588ced;
+    font-weight: bold;
+    width: 25%;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.ranked p{
+   margin: 0px;
+}
+.herocomplete {
+    margin-top: 80px;
+    text-align: center;
+    font-weight: bolder;
+}
+
+.herocomplete h1 {
+    font-weight: bold;
+    font-size: 65px;
+    margin: 0;
+}
+
+#growth{
+    color: #1551c0;
+}
+
+.small-text {
+    display: block;
+    margin-top: 10px;
+    color: black;
+    font-size: 65px;
+}
+.getstartedbtn{
+    color: white;
+    width: 190px;
+    height: 70px;
+    border: 2px solid #3b6fd1;   /* full border define karo */
+    border-radius: 40px;
+    background-color:#1e6cff;
+    outline: none;   
+    font-weight: bolder;  
+    font-size: large;
+      margin-top: 80px;
+      margin-left: 35%;
+}
+.getstartedbtn:hover{
+    background-color: #1551c0;
+     box-shadow: 0 8px 20px rgba(88, 140, 237, 0.4);
+    transform: translateY(-2px);
+
+}
+.viewworkbtn{
+    color: #3b6fd1;
+    width: 230px;
+    height:80px;
+    border: 2px solid #3b6fd1;   /* full border define karo */
+    border-radius: 40px;
+    background-color: white;
+    outline: none;               /* extra outline remove */
+     font-weight: bolder;  
+     font-size: large;
+     margin-top: 0px;
+      margin-left: 01%;
+}
+.viewworkbtn:hover{
+    background-color: #3b6fd1;
+    color: white;
+     box-shadow: 0 8px 20px rgba(59, 111, 209, 0.4);
+        transform: translateY(-2px);
+}
+.ecosystem{
+     
+    display: flex;
+    flex-direction: column;   /* new line */
+    justify-content: center;
+    align-items: center;
+        margin-top: 80px;
+        
+}
+.ecop{
+    color:#1551c0;
+    font-size: 25px;
+    font-weight: bold;
+}
+.everything{
+    font-size: 20px;
+    font-weight: bold;
+    margin-left: 20px;
+    margin-top: 40px;
+}
+.everything p{
+    color: gray;
+    font-weight: lighter;
+    margin-left: 15%;
+    display: block;
+    margin-top: 40px;
+}
+.everything span{
+    color:gray;
+    font-weight: lighter;
+    margin-left: 20%;
+  line-height: 10px;
+}
+.cards{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+     gap: 20px;
+        margin-left: 05%; 
+
+    
+}
+
+.webcard{
+    background-color: white;
+    border-radius: 30px;
+    padding: 20px;
+    display: flex;
+    margin-right: 10%;
+    flex-direction: column;
+   
+    margin-top: 20%;
+    /* margin-left: 16%; */
+    width: 90%;
+    height:70%;
+}
+.webcard:hover{
+    background-color: #f0f4ff;
+     box-shadow: 0 8px 20px rgba(59, 111, 209, 0.4);
+    transform: translateY(-2px);
+}
+.projecticon{
+    padding-top: 10px;
+    padding-left: 20px;
+    width: 100px;
+}
+.webcard h2{
+  padding-left: 0px;
+   padding-top: 60px;
+    font-size: 25px;
+    font-weight: bold;
+}
+.webcard p {
+    color: gray;
+    font-weight: lighter;
+    margin-top: 10px;
+    
+}
+.learnmorebtn{
+    color: #3b6fd1;
+    width: 120px;
+    height: 40px;
+    text-decoration: none;    
+     font-weight: bolder;  
+     font-size: medium;
+     margin-top: 20px;
+    
+}
+.seeplans{
+background-color:#0d6efd;
+ border-radius: 30px;
+   width: 90%;
+    height:70%;
+    margin-top: 20%;
+    border-radius: 30px;
+    padding: 20px;
+    color: white;
+}
+.seeplans:hover{
+    background-color: #0a58ca;
+     box-shadow: 0 8px 20px rgba(59, 111, 209, 0.4);
+    transform: translateY(-2px);
+}
+.seeplans p{
+     color: rgb(207, 203, 203);
+    padding-left: 30px;
+    margin-top: 10px;
+}
+.seeplans h2{
+padding-left: 30%;
+   padding-top: 60px;
+    font-size: 30px;
+    font-weight: bold;
+}
+.viewpricing{
+    color: #3b6fd1;
+    width: 60%;
+    height: 40px;
+    border: 2px solid #3b6fd1;   /* full border define karo */
+    border-radius: 40px;
+    background-color: white;
+    outline: none;               /* extra outline remove */
+     font-weight: bolder;  
+     font-size: medium;
+     margin-top: 20px;
+     margin-left: 20%;
+}
+.viewpricing:hover{
+    background-color: rgb(216, 216, 216);
+  
+     box-shadow: 0 8px 20px rgba(59, 111, 209, 0.4);
+        transform: translateY(-2px);
+}
+#whybussinessheading{
+    margin-left: 30%;
+    margin-top: 10%;
+}
+.whybussiness{
+ display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 20px;
+    gap: 20px;
+    margin-left: 5%;
+    margin-right: 5%;
+}
+.Builtcard{
+    background-color: rgba(255, 255, 255, 0.79);
+    border-radius: 30px;
+    padding: 20px;
+    display: flex;
+    
+    flex-direction: column;
+   
+    margin-top: 20%;
+    /* margin-left: 16%; */
+    width: 90%;
+    height:70%;
+}
+.Builtcard:hover{
+    background-color: #f0f4ff;
+     box-shadow: 0 8px 20px rgba(59, 111, 209, 0.4);
+    transform: translateY(-2px);
+}
+.Builtcard p{
+    color: gray;
+    font-weight: lighter;
+    margin-top: 10px;
+    padding-left: 10px;
+}
+.Builtcard h2{
+  padding-top: 30px;
+}
+#recentproheading{
+    margin-left: 40%;
+    margin-top: 10%;
+    font-size:50px
+}
+.recentprojects{
+    display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        margin-top: 20px;
+        margin-left: 5%;
+        text-align: center;
+        margin-right: 5%;
+       
+}
+.recentcard{
+    background-color: rgba(255, 255, 255, 0.79);
+    border-radius: 30px;
+    padding: 20px;
+    display: flex;
+    width: 90%;
+    flex-direction: column;
+   height: 90%;
+    margin-top: 20%;
+}
+.recentcard:hover{
+    background-color: #f0f4ff;
+     box-shadow: 0 8px 20px rgba(59, 111, 209, 0.4);
+    transform: translateY(-2px);
+}
+    
+.recentcard p {
+    color: black;
+    font-weight: bold;
+    margin-top: 20%;
+}
+.recentcard img{
+    margin-top: 20px;
+    width: 100%;
+    height: 250px;
+    border-radius: 30px;
+}
+.footer {
+    background-color: #1e6cff;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+    margin-top: 10%;
+    height: 100px;
+    width: 98.87vw;
+    margin-left: calc(-5vw);
+}
+.footer p {
+    margin-top: 3%;
+    font-size: 16px;
+}
+/* ── Tablet (max 1024px) ── */
+@media (max-width: 1024px) {
+ 
+  .header {
+    padding: 20px 40px;
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+ 
+  .navbar {
+    gap: 20px;
+  }
+ 
+  .navbar a {
+    font-size: 15px;
+  }
+ 
+  .ranked {
+    margin-left: 25%;
+    width: 35%;
+  }
+ 
+  .herocomplete h1,
+  .small-text {
+    font-size: 48px;
+  }
+ 
+  .getstartedbtn {
+    margin-left: 28%;
+  }
+ 
+  .cards {
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: 3%;
+    margin-right: 3%;
+  }
+ 
+  .webcard,
+  .seeplans {
+    margin-top: 10%;
+    width: 100%;
+  }
+ 
+  #whybussinessheading {
+    margin-left: 20%;
+  }
+ 
+  .whybussiness {
+    grid-template-columns: repeat(2, 1fr);
+  }
+ 
+  .Builtcard {
+    margin-top: 10%;
+    width: 100%;
+  }
+ 
+  #recentproheading {
+    margin-left: 28%;
+    font-size: 38px;
+  }
+ 
+  .recentprojects {
+    grid-template-columns: repeat(2, 1fr);
+  }
+ 
+  .recentcard {
+    width: 100%;
+    margin-top: 10%;
+  }
+}
+ 
+/* ── Mobile (max 768px) ── */
+@media (max-width: 768px) {
+ 
+  body {
+    margin-left: 3%;
+    margin-right: 3%;
+  }
+ 
+  /* Header — stack logo + hamburger */
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 16px 20px;
+    margin-left: 0;
+    margin-right: 0;
+    height: auto;
+    border-radius: 20px;
+    gap: 14px;
+    position: relative;
+  }
+ 
+  /* Navbar scrolls horizontally on small screens */
+  .navbar {
+    flex-wrap: wrap;
+    gap: 10px;
+    width: 100%;
+  }
+ 
+  .navbar a {
+    font-size: 14px;
+  }
+ 
+  .loginbtn,
+  .bookcallbtn {
+    width: 80px;
+    height: 34px;
+    font-size: 13px;
+  }
+ 
+  .bookcallbtn {
+    width: 110px;
+  }
+ 
+  /* Hero */
+  .ranked {
+    margin-left: 5%;
+    margin-right: 5%;
+    width: 80%;
+    height: auto;
+    padding: 8px 12px;
+    font-size: 12px;
+    border-radius: 20px;
+  }
+ 
+  .herocomplete {
+    margin-top: 40px;
+    padding: 0 10px;
+  }
+ 
+  .herocomplete h1,
+  .small-text {
+    font-size: 32px;
+  }
+ 
+  .getstartedbtn {
+    display: block;
+    margin: 30px auto 0 auto;
+    width: 170px;
+    height: 56px;
+    font-size: 15px;
+  }
+ 
+  .viewworkbtn {
+    display: block;
+    margin: 16px auto 0 auto;
+    width: 180px;
+    height: 56px;
+    font-size: 15px;
+  }
+ 
+  /* Ecosystem */
+  .ecosystem {
+    margin-top: 50px;
+    padding: 0 10px;
+    text-align: center;
+  }
+ 
+  .everything {
+    margin-left: 0;
+  }
+ 
+  .everything h1 {
+    font-size: 22px;
+  }
+ 
+  .everything p {
+    margin-left: 0;
+    font-size: 14px;
+  }
+ 
+  .everything span {
+    margin-left: 0;
+  }
+ 
+  /* Cards — single column */
+  .cards {
+    grid-template-columns: 1fr;
+    margin-left: 2%;
+    margin-right: 2%;
+    gap: 16px;
+  }
+ 
+  .webcard,
+  .seeplans {
+    width: 100%;
+    margin-top: 16px;
+    height: auto;
+  }
+ 
+  .seeplans h2 {
+    padding-left: 10%;
+    font-size: 24px;
+  }
+ 
+  /* Why Businesses */
+  #whybussinessheading {
+    margin-left: 5%;
+    font-size: 24px;
+    margin-top: 50px;
+  }
+ 
+  .whybussiness {
+    grid-template-columns: 1fr;
+    margin-left: 2%;
+    margin-right: 2%;
+  }
+ 
+  .Builtcard {
+    width: 100%;
+    margin-top: 16px;
+    height: auto;
+  }
+ 
+  /* Recent Projects */
+  #recentproheading {
+    margin-left: 5%;
+    font-size: 28px;
+    margin-top: 50px;
+  }
+ 
+  .recentprojects {
+    grid-template-columns: 1fr;
+    margin-left: 2%;
+    margin-right: 2%;
+  }
+ 
+  .recentcard {
+    width: 100%;
+    margin-top: 16px;
+    height: auto;
+  }
+ 
+  .recentcard p {
+    margin-top: 12px;
+  }
+ 
+  /* Footer */
+  .footer {
+    width: 106vw;
+    margin-left: calc(-3vw);
+    height: auto;
+    padding: 20px 10px;
+  }
+ 
+  .footer p {
+    margin-top: 0;
+    font-size: 14px;
+  }
+}
+ 
+/* ── Small Mobile (max 480px) ── */
+@media (max-width: 480px) {
+ 
+  .herocomplete h1,
+  .small-text {
+    font-size: 26px;
+  }
+ 
+  .ranked {
+    font-size: 10px;
+    width: 90%;
+  }
+ 
+  .getstartedbtn,
+  .viewworkbtn {
+    width: 90%;
+    max-width: 300px;
+  }
+ 
+  .everything h1 {
+    font-size: 20px;
+  }
+ 
+  #whybussinessheading {
+    font-size: 20px;
+  }
+ 
+  #recentproheading {
+    font-size: 24px;
+  }
+ 
+  .webcard h2 {
+    padding-top: 30px;
+    font-size: 20px;
+  }
+}
